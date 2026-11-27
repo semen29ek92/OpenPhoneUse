@@ -3,8 +3,9 @@ package com.phoneuse.agent
 import com.phoneuse.screen.Bounds
 import com.phoneuse.screen.ScreenSnapshot
 import com.phoneuse.screen.UiNode
-
-enum class GlobalAction { BACK, HOME, RECENTS, NOTIFICATIONS, QUICK_SETTINGS }
+enum class GlobalAction {
+    BACK, HOME, RECENTS, NOTIFICATIONS, QUICK_SETTINGS, LOCK_SCREEN
+}
 
 /**
  * What the action before a settle was: [ACTION] a touch, key or text (short settle); [APP] an app was opened
