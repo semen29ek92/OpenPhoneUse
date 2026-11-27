@@ -517,11 +517,13 @@ class AccessibilityDeviceController(
 
     override suspend fun globalAction(action: GlobalAction): Boolean {
         val code = when (action) {
-            GlobalAction.BACK -> AccessibilityService.GLOBAL_ACTION_BACK
-            GlobalAction.HOME -> AccessibilityService.GLOBAL_ACTION_HOME
-            GlobalAction.RECENTS -> AccessibilityService.GLOBAL_ACTION_RECENTS
-            GlobalAction.NOTIFICATIONS -> AccessibilityService.GLOBAL_ACTION_NOTIFICATIONS
-            GlobalAction.QUICK_SETTINGS -> AccessibilityService.GLOBAL_ACTION_QUICK_SETTINGS
+    GlobalAction.BACK -> AccessibilityService.GLOBAL_ACTION_BACK
+    GlobalAction.HOME -> AccessibilityService.GLOBAL_ACTION_HOME
+    GlobalAction.RECENTS -> AccessibilityService.GLOBAL_ACTION_RECENTS
+    GlobalAction.NOTIFICATIONS -> AccessibilityService.GLOBAL_ACTION_NOTIFICATIONS
+    GlobalAction.QUICK_SETTINGS -> AccessibilityService.GLOBAL_ACTION_QUICK_SETTINGS
+    GlobalAction.LOCK_SCREEN -> AccessibilityService.GLOBAL_ACTION_LOCK_SCREEN
+}
         }
         val s = service()
         // BACK and friends must reach the app, not a focused dock text field.
